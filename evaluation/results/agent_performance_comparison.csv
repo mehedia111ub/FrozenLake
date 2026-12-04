@@ -1,0 +1,4 @@
+,Non-Slippery,Slippery
+Random Baseline,0.2,0.0
+Final 100 Training Episodes,92.0,54.0
+Independent Evaluation,100.0,90.60000000000001

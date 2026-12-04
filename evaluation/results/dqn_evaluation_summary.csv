@@ -1,0 +1,11 @@
+,Non-Slippery,Slippery
+Evaluation Episodes,500.0,500.0
+Goals Reached,500.0,453.0
+Fell Into Hole,0.0,25.0
+Timeouts,0.0,22.0
+Average Reward,1.0,0.906
+Success Rate (%),100.0,90.60000000000001
+Average Episode Steps,10.0,80.608
+Average Successful Episode Steps,10.0,75.4083885209713
+Shortest Successful Episode,10.0,15.0
+Longest Successful Episode,10.0,196.0

@@ -1,0 +1,2 @@
+Training Episodes,Total Reward,Overall Average Reward,First 100 Average Reward,Last 100 Average Reward,Last 500 Average Reward,Overall Success Rate (%),Last 100 Success Rate (%),Average Episode Steps,Total Interactions,Optimisation Steps,Training Time (Seconds)
+5000,1401,0.2802,0.0,0.54,0.48,28.02,54.0,41.6512,208256,52049,430.4110224000001
