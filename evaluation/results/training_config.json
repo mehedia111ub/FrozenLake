@@ -1,0 +1,14 @@
+{
+    "episodes": 5000,
+    "learning_rate": 0.001,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.999,
+    "batch_size": 64,
+    "replay_capacity": 50000,
+    "target_update_frequency": 250,
+    "train_frequency": 4,
+    "max_episode_steps": 200,
+    "seed": 42
+}
